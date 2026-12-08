@@ -38,10 +38,12 @@ L.mapbox.tileLayer('fcc.0kmdy3dm', {
 
 // basemap layer controls
 L.control.layers({
-    'Street Map': L.mapbox.tileLayer('fcc.k74ed5ge').addTo(map),
-    'Satellite Map': L.mapbox.tileLayer('fcc.k74d7n0g'),
-    'Terrain Map': L.mapbox.tileLayer('fcc.k74cm3ol')
-	}, null, {position: 'topleft'}).addTo(map);
+    'Street Map': L.mapbox.styleLayer('mapbox://styles/mapbox/streets-v12').addTo(map),
+    'Satellite Map': L.mapbox.styleLayer('mapbox://styles/mapbox/satellite-v9'),
+    'Terrain Map': L.mapbox.styleLayer('mapbox://styles/mapbox/outdoors-v12')
+}, null, {
+    position: 'topleft'
+}).addTo(map);
 
 </script>
 </body>
